@@ -90,6 +90,7 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | [BC_card](https://github.com/MinahYoo/BC_card) | BC Card Consumption Data Competition · Survival Analysis of Local Businesses |
 | [monetary-policy-fx](https://github.com/MinahYoo/monetary-policy-fx) | KUSEA Team Research · KRW/USD Response to Monetary Tightening and Easing Shocks (SVAR, Local Projections) |
 | [kori-apartment-prices](https://github.com/MinahYoo/kori-apartment-prices) | Team Research · Busan Apartment Prices near the Kori Nuclear Plant after Fukushima (Difference-in-Differences) |
+| [credit-card-fraud-detection](https://github.com/MinahYoo/credit-card-fraud-detection) | Korea University Big Data Festival · Credit Card Fraud Detection Model Comparison (R) & LightGBM Prediction API (FastAPI) |
 
 <br/>
 
