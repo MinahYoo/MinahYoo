@@ -91,6 +91,8 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | [monetary-policy-fx](https://github.com/MinahYoo/monetary-policy-fx) | KUSEA Team Research · KRW/USD Response to Monetary Tightening and Easing Shocks (SVAR, Local Projections) |
 | [kori-apartment-prices](https://github.com/MinahYoo/kori-apartment-prices) | Team Research · Busan Apartment Prices near the Kori Nuclear Plant after Fukushima (Difference-in-Differences) |
 | [credit-card-fraud-detection](https://github.com/MinahYoo/credit-card-fraud-detection) | Korea University Big Data Festival · Credit Card Fraud Detection Model Comparison (R) & LightGBM Prediction API (FastAPI) |
+| [crypto-tail-risk](https://github.com/MinahYoo/crypto-tail-risk) | DB Insurance & Finance Contest · Bitcoin Tail-Risk Spillover & Defensive Portfolio (DCC-GARCH, HMM, CoVaR) |
+| [gradual-hrp](https://github.com/MinahYoo/gradual-hrp) | Course Project · Hierarchical Risk Parity with Partial Rebalancing on S&P 500 Stocks |
 
 <br/>
 
