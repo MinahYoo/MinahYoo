@@ -17,7 +17,6 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab · Founder of 
 - 🔬 **Prof. Yoonseo Jung's Lab** — Machine Learning
 - 💳 **Interests** — Credit Risk Modeling · Survival Analysis · Causal Inference · Statistical Learning for Financial Data
 - 🤝 **KUSTAI** (Korea University Statistical AI) — Founder & President
-- 🧑‍🏫 Teaching Assistant, Statistical Computer Software (R)
 
 <br/>
 
@@ -57,6 +56,16 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab · Founder of 
 | 📊 **KUSEA** | Dec 2025 – Dec 2026 |
 | 🗳️ **Research Assistant** | Political Communication Research — Data Processing · AI Simulation |
 | 📘 **Training** | PFC Technologies Credit Rating Academy, Cohort 4 |
+
+<br/>
+
+## 🧑‍🏫 Teaching Assistant
+
+| Semester | Code | Course |
+|---|---|---|
+| Fall 2026 | STAT170 | Introductory Statistics |
+| Fall 2026 | STAT180 | Statistical Computer Software (R, taught in English) |
+| Fall 2026 | ITD610 | Advanced Predictive Modeling Using Machine Learning |
 
 <br/>
 
