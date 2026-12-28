@@ -59,6 +59,7 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | [forest-welfare-kdata2026](https://github.com/MinahYoo/forest-welfare-kdata2026) | 2026 K-DATA SCIENCE Hackathon · Activity recommendation from an 11,949-person survey with CatBoost (P@1 0.68 vs. 0.43 for a popularity baseline), and program allocation by integer programming |
 | [forest-welfare-dashboard](https://github.com/MinahYoo/forest-welfare-dashboard) | Streamlit app for the forest welfare recommendations and program allocation · [Demo](https://minahyoo-forest-welfare-dashboard-app-2wa44b.streamlit.app/) |
 | [credit-card-fraud-detection](https://github.com/MinahYoo/credit-card-fraud-detection) | Korea University Big Data Festival · Seven models and a rule baseline compared in R on 284,807 transactions (0.17% fraud), with a LightGBM prediction API (FastAPI) |
+| [hidden-bias](https://github.com/MinahYoo/hidden-bias) | IBM Bob Hackathon Team Project · Agents for watsonx Orchestrate that test report conclusions for sampling bias, nonresponse bias, and Simpson's paradox, with all statistics computed in Python |
 
 ### Data Analysis
 
