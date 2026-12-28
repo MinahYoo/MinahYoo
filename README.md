@@ -65,6 +65,7 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | Repository | Description |
 |---|---|
 | [BC_card](https://github.com/MinahYoo/BC_card) | BC Card Consumption Data Competition · Card spending joined with licensing records for 635,536 stores; survival analysis of closures · [Map](https://minahyoo.github.io/BC_card/) |
+| [lendingclub-grade-calibration](https://github.com/MinahYoo/lendingclub-grade-calibration) | Whether LendingClub grades carry the same default risk across neighborhoods, on 1,265,210 loans; default probability 0.27 pp higher per 10 pp higher minority share within the same sub-grade |
 | [kori-apartment-prices](https://github.com/MinahYoo/kori-apartment-prices) | Team Research · Busan apartment prices near the Kori nuclear plant after Fukushima, difference-in-differences on 65,881 transactions |
 | [monetary-policy-fx](https://github.com/MinahYoo/monetary-policy-fx) | KUSEA Team Research · KRW/USD response to monetary tightening and easing shocks, 2003–2025 (SVAR, Local Projections) |
 
