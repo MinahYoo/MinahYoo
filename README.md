@@ -75,6 +75,7 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | [cov-diffusion-gmv](https://github.com/MinahYoo/cov-diffusion-gmv) | Diffusion, Bayesian, and shrinkage covariance estimates compared in minimum-variance portfolios of US stocks |
 | [crypto-tail-risk](https://github.com/MinahYoo/crypto-tail-risk) | DB Insurance & Finance Contest · Bitcoin tail-risk spillover and a defensive portfolio (DCC-GARCH, HMM, CoVaR) |
 | [gradual-hrp](https://github.com/MinahYoo/gradual-hrp) | Course Project · Hierarchical Risk Parity with partial rebalancing on S&P 500 stocks; rebalancing trades down 55% on average over 10 periods |
+| [factor-min-variance](https://github.com/MinahYoo/factor-min-variance) | FIND-A Sprint 1 Team Project · Factor-based covariance with a residual-risk weight; 12.0–12.1% volatility vs. 12.8% for the sample covariance on the 30 largest US stocks |
 
 <br/>
 
