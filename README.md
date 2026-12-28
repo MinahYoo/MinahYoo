@@ -88,6 +88,8 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | [forest-welfare-dashboard](https://github.com/MinahYoo/forest-welfare-dashboard) | Forest BTI Dashboard (Streamlit) · [Demo](https://minahyoo-forest-welfare-dashboard-app-2wa44b.streamlit.app/) |
 | [cov-diffusion-gmv](https://github.com/MinahYoo/cov-diffusion-gmv) | Diffusion-Model Covariance Forecasting · Minimum-Variance Portfolio |
 | [BC_card](https://github.com/MinahYoo/BC_card) | BC Card Consumption Data Competition · Survival Analysis of Local Businesses |
+| [monetary-policy-fx](https://github.com/MinahYoo/monetary-policy-fx) | KUSEA Team Research · KRW/USD Response to Monetary Tightening and Easing Shocks (SVAR, Local Projections) |
+| [kori-apartment-prices](https://github.com/MinahYoo/kori-apartment-prices) | Team Research · Busan Apartment Prices near the Kori Nuclear Plant after Fukushima (Difference-in-Differences) |
 
 <br/>
 
