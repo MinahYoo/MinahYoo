@@ -1,13 +1,13 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A41,100:2F6B5A&height=210&section=header&text=Minah%20Yoo&fontSize=54&fontColor=FFFFFF&fontAlignY=36&desc=Data%20Science%20%C3%97%20Statistics%20%C3%97%20Finance&descSize=18&descAlignY=58" width="100%" alt="Minah Yoo"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC1D6,100:F48FB1&height=210&section=header&text=Minah%20Yoo&fontSize=54&fontColor=8A3F5C&fontAlignY=36&desc=Data%20Science%20%C3%97%20Statistics%20%C3%97%20Finance&descSize=18&descAlignY=58" width="100%" alt="Minah Yoo"/>
 
 **Data Analysis & Data Science**
 
 M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 
-<a href="mailto:yoo6364@korea.ac.kr"><img src="https://img.shields.io/badge/Email-yoo6364%40korea.ac.kr-1B2A41?style=flat-square" alt="Email"/></a>
-<a href="https://github.com/MinahYoo"><img src="https://img.shields.io/badge/GitHub-MinahYoo-2F6B5A?style=flat-square&logo=github&logoColor=white" alt="GitHub"/></a>
+<a href="mailto:yoo6364@korea.ac.kr"><img src="https://img.shields.io/badge/Email-yoo6364%40korea.ac.kr-F8BBD0?style=flat-square&labelColor=8A3F5C" alt="Email"/></a>
+<a href="https://github.com/MinahYoo"><img src="https://img.shields.io/badge/GitHub-MinahYoo-F8BBD0?style=flat-square&labelColor=8A3F5C&logo=github&logoColor=white" alt="GitHub"/></a>
 
 </div>
 
@@ -35,12 +35,12 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch"/>
 <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
 <img src="https://img.shields.io/badge/CatBoost-FFCC00?style=flat-square&logoColor=black" alt="CatBoost"/>
-<img src="https://img.shields.io/badge/LightGBM-2F6B5A?style=flat-square" alt="LightGBM"/>
+<img src="https://img.shields.io/badge/LightGBM-F8BBD0?style=flat-square" alt="LightGBM"/>
 <img src="https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="pandas"/>
 <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/>
 <img src="https://img.shields.io/badge/SciPy-8CAAE6?style=flat-square&logo=scipy&logoColor=white" alt="SciPy"/>
-<img src="https://img.shields.io/badge/lifelines%20%C2%B7%20scikit--survival-2F6B5A?style=flat-square" alt="Survival Analysis"/>
-<img src="https://img.shields.io/badge/CVXPY-1B2A41?style=flat-square" alt="CVXPY"/>
+<img src="https://img.shields.io/badge/lifelines%20%C2%B7%20scikit--survival-F8BBD0?style=flat-square" alt="Survival Analysis"/>
+<img src="https://img.shields.io/badge/CVXPY-F8BBD0?style=flat-square" alt="CVXPY"/>
 
 **Tools**&nbsp;
 <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/>
@@ -117,4 +117,4 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 
 <br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1B2A41,100:2F6B5A&height=110&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFC1D6,100:F48FB1&height=110&section=footer" width="100%" alt=""/>
