@@ -77,6 +77,7 @@ M.S. in Statistics @ Korea University · Prof. Yoonseo Jung's Lab
 | [crypto-tail-risk](https://github.com/MinahYoo/crypto-tail-risk) | DB Insurance & Finance Contest · Bitcoin tail-risk spillover and a defensive portfolio (DCC-GARCH, HMM, CoVaR) |
 | [gradual-hrp](https://github.com/MinahYoo/gradual-hrp) | Course Project · Hierarchical Risk Parity with partial rebalancing on S&P 500 stocks; rebalancing trades down 55% on average over 10 periods |
 | [factor-min-variance](https://github.com/MinahYoo/factor-min-variance) | FIND-A Sprint 1 Team Project · Factor-based covariance with a residual-risk weight; 12.0–12.5% volatility vs. 12.9% for the sample covariance on the 30 largest US stocks |
+| [diffusion-delta-gamma-hedging](https://github.com/MinahYoo/diffusion-delta-gamma-hedging) | Delta-gamma hedging of SPY options, comparing diffusion-model Greeks with Black-Scholes over 2010–2024 · PyTorch, Monte Carlo Greeks |
 
 <br/>
 
